@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Fake News Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<div class="container">
+    <h1>📰 Fake News Detection</h1>
+    <p>Paste an article below to check its authenticity</p>
+
+    <textarea id="article" placeholder="Enter news article here..."></textarea>
+
+    <button onclick="checkNews()">Analyze Article</button>
+
+    <div id="result"></div>
+</div>
+
+<script src="{{ url_for('static', filename='js/index.js') }}"></script>
+</body>
+</html>
